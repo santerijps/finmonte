@@ -33,8 +33,8 @@ once, and reload after anything that should be saved.
 
 ### Switch language
 
-1. On `/`, choose "Suomi". **Expect:** `/fi/` opens with every text in Finnish.
-2. Choose "English". **Expect:** `/` opens in English.
+1. On `/`, choose "Suomeksi". **Expect:** `/fi/` opens with every text in Finnish.
+2. Choose "In English". **Expect:** `/` opens in English.
 3. Reload each page. **Expect:** the language stays, because each has its own address.
 
 ### Move around the page
