@@ -39,7 +39,7 @@ once, and reload after anything that should be saved.
 
 ### Move around the page
 
-1. Use References, Services and Contact in the header. **Expect:** the page moves to that section.
+1. Use Services, References and Contact in the header. **Expect:** the page moves to that section.
    On phones only Contact and the language link are shown.
 
 ## 4. Look for UI quirks

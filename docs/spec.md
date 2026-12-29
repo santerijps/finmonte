@@ -26,6 +26,8 @@ and pages at the bottom of the current site, the Russian version.
 - **Footer**: "Kotisivut yritykselle tuottaa ja ylläpitää Santeri Sydänmetsä", no link.
 - **Design**: `docs/design/portfolio.html`, chosen from three mockups. The others are kept beside it;
   `docs/design/original/` recreates the current site for comparison only.
+- **Section order**: introduction, services, references, contact. References are compact, in a 2×2
+  grid on desktop. Avia Park is listed twice, as on the current site.
 - **Languages**: one HTML file per language with the same structure (a test checks this), linked to
   each other in the header. No automatic redirect by browser language.
 
