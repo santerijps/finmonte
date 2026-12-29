@@ -103,8 +103,9 @@ Open `http://localhost:4173/finmonte/` (keep the trailing slash) and check:
 
 - `curl -s http://localhost:4173/finmonte/` (and each other page) shows the page's real text and
   links in the HTML, not an empty root element.
-- The canonical and `hreflang` URLs are right. `noindex` stays while this is a demo; when it replaces
-  finmonte.fi, remove it, change the URLs to the new domain and add a `sitemap.xml`.
+- The canonical and `hreflang` URLs are right. There is no `noindex`, so search
+  engines may list the site. When it replaces finmonte.fi, change the URLs to the new domain and add
+  a `sitemap.xml`.
 - An unknown URL returns status 404 once deployed.
 
 ## 7. Fix and report

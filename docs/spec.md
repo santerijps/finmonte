@@ -21,7 +21,7 @@ and pages at the bottom of the current site, the Russian version.
 ## Decisions
 
 - **Stack**: plain HTML and CSS, no client JavaScript. Bun only for building and checks.
-- **Hosting**: GitHub Pages, `noindex` until the owner switches.
+- **Hosting**: GitHub Pages, open to search engines (no `noindex`).
 - **Map**: Google Maps embed, as on the current site. It may set Google cookies.
 - **Footer**: "Kotisivut yritykselle tuottaa ja ylläpitää Santeri Sydänmetsä", no link.
 - **Design**: `docs/design/portfolio.html`, chosen from three mockups. The others are kept beside it;
