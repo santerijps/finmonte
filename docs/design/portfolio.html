@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Finmonte portfolio mockup</title>
+		<meta
+			name="claude:search"
+			content="A website design mockup for Finmonte, a construction project management company. White, precise and photo-led, with a teal accent, ruled lists and large project figures; the reference projects come right after the opening. Also called homepage concept or landing page draft."
+		/>
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap"
+		/>
+		<style>
+			:root {
+				--teal: #0a5c6b;
+				--ink: #101a1d;
+				--soft: #4c5a5e;
+				--line: #c9d2d4;
+			}
+			* {
+				box-sizing: border-box;
+				min-width: 0;
+				margin: 0;
+			}
+			html {
+				scroll-behavior: smooth;
+			}
+			body {
+				color-scheme: light;
+				background: #fff;
+				color: var(--ink);
+				font:
+					400 17px/1.55 "Instrument Sans",
+					Arial,
+					sans-serif;
+				overflow-x: clip;
+			}
+			img {
+				display: block;
+				max-width: 100%;
+			}
+			a {
+				color: var(--teal);
+				text-underline-offset: 4px;
+			}
+			:focus-visible {
+				outline: 3px solid var(--teal);
+				outline-offset: 3px;
+			}
+			.in {
+				width: min(1200px, 100% - 40px);
+				margin-inline: auto;
+			}
+			h1,
+			h2,
+			h3 {
+				font-weight: 500;
+				line-height: 1.08;
+				letter-spacing: -0.02em;
+				text-wrap: balance;
+			}
+			h2 {
+				font-size: clamp(28px, 3.4vw, 40px);
+			}
+			section {
+				padding-block: clamp(52px, 7vw, 96px);
+			}
+			header {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				gap: 20px;
+				padding-block: 18px;
+			}
+			header b {
+				font:
+					700 24px/1 Arial,
+					sans-serif;
+			}
+			nav {
+				display: flex;
+				gap: 28px;
+			}
+			nav a {
+				color: var(--ink);
+				text-decoration: none;
+				padding-block: 10px;
+			}
+			nav a:hover {
+				text-decoration: underline;
+			}
+			.top {
+				display: grid;
+				grid-template-columns: 7fr 5fr;
+				gap: 24px clamp(24px, 5vw, 72px);
+				align-items: end;
+				padding-block: clamp(28px, 5vw, 64px);
+			}
+			h1 {
+				font-size: clamp(36px, 5.2vw, 66px);
+			}
+			.top p {
+				font-size: 19px;
+				color: var(--soft);
+			}
+			.top a {
+				display: inline-block;
+				margin-top: 20px;
+				padding: 13px 24px;
+				background: var(--teal);
+				color: #fff;
+				font-weight: 600;
+				text-decoration: none;
+			}
+			.top a:hover {
+				background: #084a56;
+			}
+			.wide {
+				width: 100%;
+				height: clamp(240px, 40vw, 560px);
+				object-fit: cover;
+				object-position: 50% 42%;
+			}
+			.ref {
+				display: grid;
+				grid-template-columns: minmax(0, 402px) 1fr auto;
+				gap: 20px clamp(24px, 4vw, 56px);
+				align-items: center;
+				padding-block: 28px;
+				border-top: 1px solid var(--line);
+			}
+			.ref:last-child {
+				border-bottom: 1px solid var(--line);
+			}
+			.ref img {
+				width: 100%;
+				aspect-ratio: 4/3;
+				object-fit: cover;
+			}
+			.ref h3 {
+				font-size: clamp(23px, 2.4vw, 30px);
+			}
+			.ref p {
+				color: var(--soft);
+				margin-top: 8px;
+			}
+			.fig {
+				font-size: clamp(34px, 4.4vw, 56px);
+				letter-spacing: -0.03em;
+				line-height: 1;
+				color: var(--teal);
+				text-align: right;
+				font-variant-numeric: tabular-nums;
+			}
+			.fig small {
+				display: block;
+				margin-top: 8px;
+				font-size: 15px;
+				letter-spacing: 0;
+				color: var(--soft);
+			}
+			#references h2 {
+				margin-bottom: 36px;
+			}
+			.teal {
+				background: var(--teal);
+				color: #fff;
+			}
+			.two {
+				display: grid;
+				grid-template-columns: 5fr 7fr;
+				gap: 28px clamp(24px, 6vw, 88px);
+			}
+			.list {
+				list-style: none;
+				padding: 0;
+			}
+			.list li {
+				padding-block: 20px;
+				border-top: 1px solid #5b97a2;
+				font-size: clamp(22px, 2.6vw, 32px);
+				line-height: 1.15;
+				letter-spacing: -0.01em;
+			}
+			.list li:last-child {
+				border-bottom: 1px solid #5b97a2;
+			}
+			.teal p {
+				color: #def0f3;
+				margin-top: 18px;
+				max-width: 42ch;
+			}
+			.about {
+				color: var(--soft);
+			}
+			.about p + p {
+				margin-top: 14px;
+			}
+			.strip {
+				display: grid;
+				grid-template-columns: repeat(4, 1fr);
+				gap: 12px;
+				margin-top: clamp(36px, 5vw, 64px);
+			}
+			.strip img {
+				width: 100%;
+				aspect-ratio: 4/3;
+				object-fit: cover;
+			}
+			#contact {
+				border-top: 1px solid var(--line);
+			}
+			address {
+				font-style: normal;
+			}
+			address p + p {
+				margin-top: 16px;
+			}
+			address a {
+				font-size: clamp(20px, 2.3vw, 28px);
+				letter-spacing: -0.01em;
+				overflow-wrap: anywhere;
+			}
+			.map {
+				display: grid;
+				place-content: center;
+				text-align: center;
+				min-height: 300px;
+				padding: 24px;
+				background: #e3eced;
+				color: var(--soft);
+				font-size: 15px;
+				margin-top: 36px;
+			}
+			footer {
+				padding-block: 24px;
+				background: var(--ink);
+				color: #d5dfe1;
+				font-size: 15px;
+			}
+			@media (max-width: 820px) {
+				.top,
+				.two {
+					grid-template-columns: 1fr;
+				}
+				.ref {
+					grid-template-columns: minmax(0, 280px) 1fr;
+					grid-template-rows: 1fr auto 1fr;
+					row-gap: 12px;
+				}
+				.ref img {
+					grid-row: 1/4;
+				}
+				.ref > div {
+					grid-column: 2;
+				}
+				.ref > div:nth-child(2) {
+					align-self: end;
+				}
+				.ref .fig {
+					align-self: start;
+					grid-row: 2/4;
+				}
+				.fig {
+					text-align: left;
+				}
+				.strip {
+					grid-template-columns: 1fr 1fr;
+				}
+			}
+			@media (max-width: 560px) {
+				nav a:not(:last-child) {
+					display: none;
+				}
+				.ref {
+					display: block;
+				}
+				.ref > div {
+					margin-top: 18px;
+				}
+			}
+			@media (prefers-reduced-motion: reduce) {
+				html {
+					scroll-behavior: auto;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<header class="in">
+			<b>FINMONTE</b>
+			<nav>
+				<a href="#references">References</a
+				><a href="#services">Services</a><a href="#contact">Contact</a>
+			</nav>
+		</header>
+		<div class="in top">
+			<h1>Construction projects, managed from plot to handover</h1>
+			<div>
+				<p>
+					Oy Finmonte Ab specialises in project development and
+					construction management for residential, commercial and
+					industrial buildings.
+				</p>
+				<a href="#contact">Contact us</a>
+			</div>
+		</div>
+		<img
+			class="wide"
+			src="./images/hero.webp"
+			alt="Large industrial building with a glazed bridge above the road"
+		/>
+		<section id="references">
+			<div class="in">
+				<h2>References</h2>
+				<article class="ref">
+					<img
+						src="./images/kuva_11.jpg"
+						alt="Glass facade of the Avia Park shopping centre"
+					/>
+					<div>
+						<h3>Avia Park, Moscow</h3>
+						<p>Commercial</p>
+					</div>
+					<div class="fig">
+						500,000 m²<small>gross building area</small>
+					</div>
+				</article>
+				<article class="ref">
+					<img
+						src="./images/kuva_12.jpg"
+						alt="Visualisation of a residential area with tower blocks"
+					/>
+					<div>
+						<h3>Area development, Voronezh</h3>
+						<p>Apartments</p>
+					</div>
+					<div class="fig">
+						240,000 m²<small>gross building area</small>
+					</div>
+				</article>
+				<article class="ref">
+					<img
+						src="./images/kuva_10.jpg"
+						alt="Visualisation of a logistics terminal with loading docks"
+					/>
+					<div>
+						<h3>
+							Logistics terminal and warehouse, Saint Petersburg
+						</h3>
+						<p>Basic structures</p>
+					</div>
+				</article>
+			</div>
+		</section>
+		<section class="teal" id="services">
+			<div class="in two">
+				<div>
+					<h2>Services</h2>
+					<p>
+						Our services cover all construction disciplines: civil
+						works, mechanical and electrical works, building
+						automation and due diligence.
+					</p>
+				</div>
+				<ul class="list">
+					<li>Project planning</li>
+					<li>Due diligence</li>
+					<li>Construction management</li>
+					<li>Site supervision and inspection</li>
+				</ul>
+			</div>
+		</section>
+		<section>
+			<div class="in">
+				<div class="two">
+					<h2>Tailored to each customer</h2>
+					<div class="about">
+						<p>
+							Our people have worked in the construction market
+							for many years and know both the market and local
+							conditions well.
+						</p>
+						<p>
+							We work closely with our customers to understand
+							their needs and wishes. Our partner network consists
+							of leading specialists in the construction industry.
+						</p>
+						<p>
+							We bring the latest design solutions, cost savings
+							and increased revenue to our customers.
+						</p>
+					</div>
+				</div>
+				<div class="strip">
+					<img
+						src="./images/kuva_2.jpg"
+						alt="Shopping centre atrium with a glass lift tower"
+					/><img
+						src="./images/kuva_4.jpg"
+						alt="Construction site with a red crane"
+					/><img
+						src="./images/company_3.jpg"
+						alt="Visualisation of apartment towers beside a park"
+					/><img
+						src="./images/kuva_15.jpg"
+						alt="Shopping centre walkway with a glass roof"
+					/>
+				</div>
+			</div>
+		</section>
+		<section id="contact">
+			<div class="in">
+				<div class="two">
+					<h2>Contact</h2>
+					<address>
+						<p>Jari Sydänmetsä, CEO</p>
+						<p><a href="tel:+358400280109">+358 400 280 109</a></p>
+						<p>
+							<a href="mailto:jari.sydanmetsa@finmonte.fi"
+								>jari.sydanmetsa@finmonte.fi</a
+							>
+						</p>
+						<p>Eteläranta 6, 70820 Kuopio</p>
+					</address>
+				</div>
+				<div class="map">
+					Google Map of Eteläranta 6, Kuopio<br />appears here on the
+					live site
+				</div>
+			</div>
+		</section>
+		<footer lang="fi">
+			<div class="in">
+				Kotisivut yritykselle tuottaa ja ylläpitää Santeri Sydänmetsä
+			</div>
+		</footer>
+	</body>
+</html>

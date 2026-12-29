@@ -1,0 +1,44 @@
+/* Design tokens, measured from finmonte.fi. Use these instead of raw values. */
+:root {
+	color-scheme: light;
+
+	--font-body: "DM Sans", sans-serif;
+	--font-heading: "Lexend", sans-serif;
+	--font-service: "Poppins", sans-serif;
+	--font-brand: Arial, sans-serif;
+
+	--text-small: 1rem;
+	--text-body: 1.2rem;
+	--text-person: 1.5rem;
+	--text-contact: 1.75rem;
+	--text-section: 2rem;
+	--text-service: 1.9rem;
+	--text-hero: min(2.5rem, 10.5vw);
+	--text-brand: 1.875rem;
+
+	--color-bg: #ffffff;
+	--color-text: #333333;
+	--color-brand: #144fac;
+	--color-on-brand: #ffffff;
+	--color-link: #3a5fb8;
+	--color-hero-overlay: rgb(82 122 210 / 0.5);
+	--shadow-hero-text:
+		0 0 0.25rem rgb(20 79 172 / 0.7), 0 0 1rem rgb(20 79 172 / 0.6);
+
+	--space-paragraph: 0.9rem;
+	--space-gutter: 0.625rem;
+	--space-gap: 1.25rem;
+	--space-section: 3rem;
+	--space-large: 5rem;
+
+	--radius: 5px;
+	--width-page: 71.25rem;
+}
+
+@media (min-width: 768px) {
+	:root {
+		--text-service: 3rem;
+		--text-hero: 3.5rem;
+		--text-brand: 3.1875rem;
+	}
+}
