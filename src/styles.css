@@ -123,6 +123,7 @@ section {
 
 .intro p {
 	color: var(--color-muted);
+	max-width: 34rem;
 	font-size: var(--text-lead);
 }
 
@@ -292,13 +293,8 @@ section {
 }
 
 @media (min-width: 52rem) {
-	.split {
+	.split:not(.intro) {
 		grid-template-columns: 5fr 7fr;
-	}
-
-	.intro {
-		grid-template-columns: 7fr 5fr;
-		align-items: end;
 	}
 
 	.projects {
@@ -311,6 +307,14 @@ section {
 
 	.photos {
 		grid-template-columns: repeat(4, 1fr);
+	}
+}
+
+/* Side by side only once the text is no taller than the heading. */
+@media (min-width: 72rem) {
+	.intro {
+		grid-template-columns: 7fr 5fr;
+		align-items: end;
 	}
 }
 
