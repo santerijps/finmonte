@@ -1,4 +1,4 @@
-# Finmonte website: spec (draft, waiting for design approval)
+# Finmonte website: spec (approved)
 
 ## Problem and v1 scope
 
@@ -7,6 +7,8 @@ Success: the owner sees a professional, clear demo and agrees to switch.
 
 In: one responsive page with the company introduction, services, references, contact details and
 map, reusing Finmonte's texts and photos.
+
+The site is in English (default, `/`) and Finnish (`/fi/`).
 
 Out: analytics, cookie banner, image gallery/lightbox, animations, the "Rakennusliike ..." links
 and pages at the bottom of the current site, the Russian version.
@@ -22,17 +24,18 @@ and pages at the bottom of the current site, the Russian version.
 - **Hosting**: GitHub Pages, `noindex` until the owner switches.
 - **Map**: Google Maps embed, as on the current site. It may set Google cookies.
 - **Footer**: "Kotisivut yritykselle tuottaa ja ylläpitää Santeri Sydänmetsä", no link.
-- **Design**: not a copy of the current site. Options in `docs/design/`: `skyline.html`,
-  `portfolio.html`, `site-office.html`. `docs/design/original/` recreates the current site for
-  comparison only.
+- **Design**: `docs/design/portfolio.html`, chosen from three mockups. The others are kept beside it;
+  `docs/design/original/` recreates the current site for comparison only.
+- **Languages**: one HTML file per language with the same structure (a test checks this), linked to
+  each other in the header. No automatic redirect by browser language.
 
-## Open
+## Open, for the owner
 
-- Which design.
-- Language: the current page mixes Finnish and English. The mockups are all in English, with the
-  Finnish introduction translated and the English text lightly edited. The owner must approve it.
-- The owner's permission to reuse the photos, and the licence of the large facade photo, which looks
-  like a stock image. This repository is public.
+- Approve the texts. Finnish: the introduction is from the current site, the rest is translated.
+  English: the introduction is translated, the rest is lightly edited from the current site.
+- Permission to reuse the photos, and the licence of the large facade photo, which looks like a
+  stock image. This repository is public.
+- Google Maps may set cookies, so a cookie notice may be needed before launch.
 
 ## Milestones
 

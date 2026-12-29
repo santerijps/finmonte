@@ -245,7 +245,10 @@ iframe:focus-visible {
 
 	.hero {
 		background-image:
-			linear-gradient(var(--color-hero-overlay), var(--color-hero-overlay)),
+			linear-gradient(
+				var(--color-hero-overlay),
+				var(--color-hero-overlay)
+			),
 			url("../images/hero.webp");
 	}
 

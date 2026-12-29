@@ -22,7 +22,8 @@
 	--color-on-brand: #ffffff;
 	--color-link: #3a5fb8;
 	--color-hero-overlay: rgb(82 122 210 / 0.5);
-	--shadow-hero-text: 0 0 0.25rem rgb(20 79 172 / 0.7), 0 0 1rem rgb(20 79 172 / 0.6);
+	--shadow-hero-text:
+		0 0 0.25rem rgb(20 79 172 / 0.7), 0 0 1rem rgb(20 79 172 / 0.6);
 
 	--space-paragraph: 0.9rem;
 	--space-gutter: 0.625rem;
