@@ -156,7 +156,7 @@ section {
 
 .project {
 	display: grid;
-	grid-template-columns: minmax(5rem, 2fr) minmax(min-content, 3fr);
+	grid-template-columns: clamp(5.5rem, 30vw, 12rem) 1fr;
 	gap: 0 clamp(0.75rem, 4vw, 1.25rem);
 	align-items: center;
 	padding-block: 1.25rem;
@@ -302,6 +302,10 @@ section {
 
 	.projects {
 		grid-template-columns: repeat(2, 1fr);
+	}
+
+	.project {
+		grid-template-columns: 2fr 3fr;
 	}
 
 	.photos {
