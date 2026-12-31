@@ -279,6 +279,20 @@ section {
 	background: var(--color-placeholder);
 }
 
+.not-found {
+	display: grid;
+	gap: var(--space-text);
+	padding-block: var(--space-section);
+}
+
+.not-found h1 {
+	font-size: var(--text-title);
+}
+
+.not-found h2 {
+	margin-block-start: var(--space-block);
+}
+
 .footer {
 	padding-block: 1.5rem;
 	background: var(--color-footer);

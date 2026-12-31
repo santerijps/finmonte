@@ -8,7 +8,8 @@ Success: the owner sees a professional, clear demo and agrees to switch.
 In: one responsive page with the company introduction, services, references, contact details and
 map, reusing Finmonte's texts and photos.
 
-The site is in English (default, `/`) and Finnish (`/fi/`).
+The site is in Finnish (default, `/`) and English (`/en/`). An unknown address shows a short page in
+both languages with links to the front pages.
 
 Out: analytics, cookie banner, image gallery/lightbox, animations, the "Rakennusliike ..." links
 and pages at the bottom of the current site, the Russian version.
@@ -21,7 +22,9 @@ and pages at the bottom of the current site, the Russian version.
 ## Decisions
 
 - **Stack**: plain HTML and CSS, no client JavaScript. Bun only for building and checks.
-- **Hosting**: GitHub Pages, open to search engines (no `noindex`).
+- **Hosting**: GitHub Pages at the root of `finmonte.fi`, open to search engines and AI crawlers. Only
+  `404.html` has `noindex`.
+- **Structured data**: each page describes the company in JSON-LD. It repeats only what the page shows.
 - **Map**: Google Maps embed, as on the current site. It may set Google cookies.
 - **Footer**: "Kotisivut yritykselle tuottaa ja ylläpitää Santeri Sydänmetsä", no link.
 - **Design**: `docs/design/portfolio.html`, chosen from three mockups. The others are kept beside it;

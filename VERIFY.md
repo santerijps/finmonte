@@ -25,16 +25,18 @@ once, and reload after anything that should be saved.
 
 ### Contact Finmonte
 
-1. Open `/`. **Expect:** the English page, with "Contact us" visible without scrolling on desktop.
-2. Choose "Contact us". **Expect:** the page moves to the contact details.
+1. Open `/`. **Expect:** the Finnish page, with "Ota yhteyttä" visible without scrolling on desktop.
+2. Choose "Ota yhteyttä". **Expect:** the page moves to the contact details.
 3. Check the phone and email links. **Expect:** `tel:+358400280109` and
    `mailto:jari.sydanmetsa@finmonte.fi`.
 4. Look at the map. **Expect:** Google Maps shows Eteläranta 6, Kuopio, in the page's language.
+5. Check the business ID below the address. **Expect:** `0972917-2`.
+6. Repeat on `/en/`, where the button is "Contact us".
 
 ### Switch language
 
-1. On `/`, choose "Suomeksi". **Expect:** `/fi/` opens with every text in Finnish.
-2. Choose "In English". **Expect:** `/` opens in English.
+1. On `/`, choose "In English". **Expect:** `/en/` opens with every text in English.
+2. Choose "Suomeksi". **Expect:** `/` opens in Finnish.
 3. Reload each page. **Expect:** the language stays, because each has its own address.
 
 ### Move around the page
@@ -42,9 +44,15 @@ once, and reload after anything that should be saved.
 1. Use Services, References and Contact in the header. **Expect:** the page moves to that section.
    On phones only Contact and the language link are shown.
 
+### Reach a missing page
+
+1. Open `/404.html`. In the production build (section 6), open `/old/article/` instead.
+   **Expect:** "Sivua ei löytynyt" and "Page not found", with styles loaded.
+2. Use each link. **Expect:** `/` opens in Finnish and `/en/` in English.
+
 ## 4. Look for UI quirks
 
-Look at both languages at 360, 768 and
+Look at both languages and the missing page at 360, 768 and
 1280 px wide. Take screenshots and actually look at them. Compare with
 `docs/design/`.
 
@@ -79,16 +87,15 @@ Look at the same screenshots again, as someone who has never seen the app:
 
 ## 6. Check the production build
 
-Users get the minified build under a subpath on GitHub Pages, not the dev server. Build it and
-serve it the same way:
+Users get the minified build at the root of finmonte.fi, not the dev server. Build it and serve it the
+same way:
 
 ```bash
 bun run build
-rm -rf .preview && mkdir .preview && cp -r dist .preview/finmonte
-bunx serve -l 4173 .preview
+bunx serve -l 4173 dist
 ```
 
-Open `http://localhost:4173/finmonte/` (keep the trailing slash) and check:
+Open `http://localhost:4173/` and check:
 
 - **Functionality**: go through the user flows in section 3 again. Everything works as it did on
   the dev server, with no console errors or missing files (404s).
@@ -101,11 +108,11 @@ Open `http://localhost:4173/finmonte/` (keep the trailing slash) and check:
 
 **Search visibility**, for every public page:
 
-- `curl -s http://localhost:4173/finmonte/` (and each other page) shows the page's real text and
+- `curl -s http://localhost:4173/` (and each other page) shows the page's real text and
   links in the HTML, not an empty root element.
-- The canonical and `hreflang` URLs are right. There is no `noindex`, so search
-  engines may list the site. When it replaces finmonte.fi, change the URLs to the new domain and add
-  a `sitemap.xml`.
+- The canonical and `hreflang` URLs are right. Only `404.html` has `noindex`.
+- `/robots.txt` allows all crawlers, and `/sitemap.xml` lists every public page.
+- The JSON-LD company details match the contact details on the page.
 - An unknown URL returns status 404 once deployed.
 
 ## 7. Fix and report
