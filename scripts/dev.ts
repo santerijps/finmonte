@@ -1,10 +1,11 @@
-import english from "../src/index.html";
-import finnish from "../src/fi/index.html";
+import english from "../src/en/index.html";
+import finnish from "../src/index.html";
+import notFound from "../src/404.html";
 
 const server = Bun.serve({
 	development: true,
 	port: Number(process.env.PORT ?? 3000),
-	routes: { "/": english, "/fi/": finnish },
+	routes: { "/": finnish, "/en/": english, "/404.html": notFound },
 	fetch: () => new Response("Not found", { status: 404 }),
 });
 

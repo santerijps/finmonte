@@ -4,7 +4,7 @@
 	"type": "module",
 	"scripts": {
 		"dev": "bun --watch scripts/dev.ts",
-		"build": "rm -rf dist && bun build ./src/index.html ./src/fi/index.html --outdir dist --minify && cp -r public/. dist/",
+		"build": "rm -rf dist && bun build ./src/index.html ./src/en/index.html ./src/404.html --outdir dist --minify && cp -r public/. dist/",
 		"lint": "oxlint src test scripts"
 	},
 	"devDependencies": {
